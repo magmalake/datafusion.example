@@ -18,7 +18,7 @@ mojo = "==1.3.0"
 # rather than published tins because a shared library is built from source
 # here, and the sibling working trees are what CI checks out beside this repo.
 [tasks]
-lib = { cmd = "mkdir -p build && mojo build --emit shared-lib src/bridge.mojo -I src -I ../../iceberg.mojo/src -I ../../parquet.mojo/src -I ../../parquet.mojo/full/src -I ../../arrow-mlake.mojo/src -I ../../memory-region.mojo/src -I ../../avro.mojo/src -I ../../deflate.mojo/src -I ../../thrift.mojo/src -I ../../zstd.mojo/src -I ../../snappy.mojo/src -I ../../lz4.mojo/src -I ../../brotli.mojo/src -I ../../hashes.mojo/src -I ../../roaring.mojo/src -I ../../objectstore.mojo/src -I ../../threads.mojo/src -I ../../threads.mojo/compat -o build/libmlake_bridge$SHLIB_EXT" }
+lib = { cmd = "mkdir -p build && mojo build --emit shared-lib src/bridge.mojo -I src -I ../../iceberg.mojo/src -I ../../parquet.mojo/src -I ../../arrow-mlake.mojo/src -I ../../memory-region.mojo/src -I ../../avro.mojo/src -I ../../deflate.mojo/src -I ../../thrift.mojo/src -I ../../zstd.mojo/src -I ../../snappy.mojo/src -I ../../lz4.mojo/src -I ../../brotli.mojo/src -I ../../hashes.mojo/src -I ../../roaring.mojo/src -I ../../objectstore.mojo/src -I ../../threads.mojo/src -I ../../threads.mojo/compat -o build/libmlake_bridge$SHLIB_EXT" }
 
 [target.osx-arm64.activation.env]
 SHLIB_EXT = ".dylib"
